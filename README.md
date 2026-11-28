@@ -1,52 +1,79 @@
-# SWYNEX — Data Cleaning & Preparation (Task 1)
+🚢 Titanic Dataset – Data Cleaning & Preparation
 
-## Project objective
-Clean a public Titanic passenger dataset and prepare it for analysis.
+SWYNEX | Data Analyst Project
 
-## Dataset
-- Name: Titanic passenger dataset
-- Source: https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv
-- Original size: 891 rows × 12 columns
-- The raw file is downloaded by the script; it is not modified.
-- Dataset source repository: https://github.com/datasciencedojo/datasets
+📌 Project Overview
 
-## How to run (Google Colab — easiest)
-1. Open https://colab.research.google.com/
-2. Choose **New notebook**.
-3. Upload `src/clean_data.py` from this project, or paste its code into a cell.
-4. Run: `!pip -q install pandas`
-5. Run: `!python clean_data.py` (if uploaded to the Colab root; otherwise use the correct path).
-6. Download `outputs/titanic_cleaned.csv` and `outputs/data_quality_report.txt`.
-   The script downloads the original public CSV automatically.
+This project focuses on cleaning and preparing the Titanic dataset using Python and Pandas.
 
-## Cleaning process
-1. Load and inspect the public CSV.
-2. Standardize column names (lowercase, underscores).
-3. Trim whitespace and standardize text fields (`sex`, `embarked`).
-4. Check exact duplicate rows and duplicate passenger IDs; remove duplicates if found.
-5. Convert numeric fields to numeric types and validate binary/category values.
-6. Handle missing values:
-   - `age`: fill with median age.
-   - `embarked`: fill with most frequent value (mode).
-   - `cabin`: create `has_cabin` indicator, then remove the very sparse original cabin field.
-   - `fare`: fill with median if any values are missing.
-7. Keep plausible fare/age outliers; flag them rather than deleting legitimate passengers.
-8. Export the cleaned CSV and a text quality report.
+The objective is to transform raw data into a clean, structured, and analysis-ready dataset while generating a data quality report.
 
-## Important notes
-- The pipeline is reproducible and preserves passenger records unless they are verified duplicates.
-- Missing `age` is imputed with the overall median. For a production project, a group-wise median could be evaluated.
-- `has_cabin` preserves whether a cabin was recorded before dropping the sparse `cabin` column.
-- Outliers are flagged using the IQR rule; they are not automatically deleted because extreme fares may be genuine.
+🎯 Project Objectives
 
-## Deliverables
-- `src/clean_data.py` — reusable cleaning script.
-- `outputs/titanic_cleaned.csv` — generated after running the script.
-- `outputs/data_quality_report.txt` — generated audit report.
-- `README.md` — project explanation and run instructions.
+- Understand and inspect the raw dataset.
+- Identify missing values.
+- Check duplicate records.
+- Review data types and data quality.
+- Clean and prepare the dataset.
+- Generate a cleaned CSV file.
+- Create a data quality report.
 
-## Tools
-Python, pandas.
+🛠️ Tools & Technologies
 
-## Author
+- Python
+- Pandas
+- Jupyter Notebook
+- Google Colab
+- GitHub
+
+📂 Project Structure
+
+File Name| Description
+README.md| Project documentation
+requirements.txt| Project dependencies
+clean_data.py| Python data cleaning script
+titanic_cleaned.csv| Cleaned Titanic dataset
+data_quality_report.txt| Data quality summary
+
+🔍 Data Cleaning Process
+
+1. Data Loading
+2. Data Inspection
+3. Missing Value Analysis
+4. Duplicate Record Checking
+5. Data Type Inspection
+6. Data Cleaning and Preparation
+7. Cleaned Dataset Export
+8. Data Quality Reporting
+
+📊 Project Deliverables
+
+- Cleaned Titanic Dataset (CSV)
+- Data Quality Report (TXT)
+- Python Cleaning Script (PY)
+- Project Documentation (README)
+
+💡 Key Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Data preprocessing using Pandas.
+- Identifying data quality issues.
+- Working with CSV files.
+- Python-based data cleaning.
+- Organizing and documenting data projects.
+- Using GitHub for project version control.
+
+👨‍💻 Author
+
 Vicky Dhankhar
+
+Aspiring Data Analyst
+
+GitHub: "vickydhankhar990-glitch" (https://github.com/vickydhankhar990-glitch)
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository.
+
+Project: SWYNEX – Data Cleaning & Preparation
