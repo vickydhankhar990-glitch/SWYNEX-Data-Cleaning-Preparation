@@ -1,0 +1,16 @@
+SWYNEX TASK 1 — DATA QUALITY REPORT
+==========================================
+Source: https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv
+Original shape: 891 rows x 12 columns
+Cleaned shape: 891 rows x 15 columns
+Exact duplicate rows detected: 0
+Duplicate passenger IDs detected: 0
+Age missing values filled with median: 177 (28.00)
+Fare missing values filled with median: 0 (14.45)
+Embarked missing values filled with mode: 2 (S)
+Cabin: converted to has_cabin indicator; original sparse column removed.
+Age outliers flagged (IQR): 66
+Fare outliers flagged (IQR): 116
+Remaining missing cells: 0
+Remaining exact duplicate rows: 0
+Outliers were flagged, not deleted, to avoid removing potentially valid records.
